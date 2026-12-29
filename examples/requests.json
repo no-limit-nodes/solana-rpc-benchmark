@@ -1,0 +1,16 @@
+[
+  {
+    "name": "wallet token accounts",
+    "method": "getTokenAccountsByOwner",
+    "params": [
+      "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      { "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA" },
+      { "encoding": "jsonParsed", "commitment": "confirmed" }
+    ]
+  },
+  {
+    "name": "pool state",
+    "method": "getAccountInfo",
+    "params": ["Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE", { "encoding": "base64", "commitment": "processed" }]
+  }
+]
